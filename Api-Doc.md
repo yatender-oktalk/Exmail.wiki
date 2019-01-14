@@ -2,6 +2,7 @@
 
 POST localhost:4000/api/messages/new
 body ->
+```
 {
   "body": "hi I am posting this as a postman user new mail",
   "subject": "postman testing",
@@ -12,7 +13,7 @@ body ->
   "bcc": [{"email": "jeet@gmail.com", "name": "yatender"}],
   "receiver": [{"email": "yatender@getvokal.com"}]
 }
-
+```
 
 *reply
 include thread id and the email you want to give reply to
